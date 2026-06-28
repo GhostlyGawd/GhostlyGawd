@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-banner.png" width="100%"
+  <img src="https://raw.githubusercontent.com/GhostlyGawd/GhostlyGawd/main/profile-banner.png" width="100%"
        alt="ghostly — builds developer tools for AI coding agents. solo dev, nocturnal, percolating. The worktree board, seven lanes, one live: everloop, grove, recursive-harness (live), commit-gate, engineering-board, codeweb, viewforge. kept on the record — 144 hit / 38 miss.">
 </div>
 
