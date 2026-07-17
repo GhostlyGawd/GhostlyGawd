@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GhostlyGawd/GhostlyGawd/main/profile-banner-v2.svg" width="100%" alt="Ghostly — AI agent systems and developer tools. Durable workflows, observable agents, evidence-backed engineering.">
+  <img src="https://raw.githubusercontent.com/GhostlyGawd/GhostlyGawd/main/brand/profile-banner-cyber-v1.png" width="100%" alt="Ghostly — an electric-blue retro-futurist skyline and ocean banner for AI agent systems and developer tools.">
 </div>
 
 <br>
@@ -8,7 +8,7 @@ I’m an independent developer building tools that make AI coding agents more **
 
 My work sits at the intersection of developer tooling, agent orchestration, and evidence-driven engineering—turning fragile one-off prompts into repeatable systems with persistent state, regression checks, and operational guardrails.
 
-## Featured work
+## Selected systems
 
 <table>
   <tr>
@@ -30,13 +30,13 @@ My work sits at the intersection of developer tooling, agent orchestration, and 
   </tr>
 </table>
 
-## More tools
+## Field tools
 
 - **[Goal Prompts](https://github.com/GhostlyGawd/goal-prompts)** — 30 evidence-driven mission briefs for auditing repositories and producing actionable reports. **[Try it live →](https://goal-prompts.vercel.app)**
 - **[Engineering Board](https://github.com/GhostlyGawd/engineering-board)** — autonomous work routing, validation, and session-end accountability for Claude Code. **[View the board →](https://ghostlygawd.github.io/engineering-board/)**
 - **[ViewForge](https://github.com/GhostlyGawd/viewforge)** — a tested, learning-loop pipeline for research, scripting, motion, editing, distribution, and measurement.
 
-## How I build
+## Operating principles
 
 - **Persistent state over ephemeral context** — important work survives restarts, handoffs, and context limits.
 - **Measurable learning over vague “self-improvement”** — predictions, outcomes, and regressions stay on the record.
