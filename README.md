@@ -1,18 +1,50 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GhostlyGawd/GhostlyGawd/main/profile-banner.png" width="100%"
-       alt="ghostly — builds developer tools for AI coding agents. solo dev, nocturnal, percolating. The worktree board, seven lanes, one live: everloop, grove, recursive-harness (live), commit-gate, engineering-board, codeweb, viewforge. kept on the record — 144 hit / 38 miss.">
+  <img src="https://raw.githubusercontent.com/GhostlyGawd/GhostlyGawd/main/profile-banner-v2.svg" width="100%" alt="Ghostly — AI agent systems and developer tools. Durable workflows, observable agents, evidence-backed engineering.">
 </div>
 
 <br>
 
-**solo dev · nocturnal · percolating** — i build developer tools for AI coding agents, mostly for Claude Code.
+I’m an independent developer building tools that make AI coding agents more **durable, observable, and accountable**.
 
-- **[everloop](https://github.com/GhostlyGawd/everloop)** — agents that keep running on their own, over durable on-disk state
-- **[grove](https://github.com/GhostlyGawd/grove)** — a dashboard for a swarm of CLI coding agents in isolated git worktrees
-- **[recursive-harness](https://github.com/GhostlyGawd/recursive-harness)** — a Claude Code setup of versioned skills, hooks, agents, and a calibration ledger
-- **[commit-gate](https://github.com/GhostlyGawd/commit-gate)** — enforces a commit-message template on every commit
-- **[engineering-board](https://github.com/GhostlyGawd/engineering-board)** — an engineering to-do board the agents keep updated themselves
-- **[codeweb](https://github.com/GhostlyGawd/codeweb)** — turns a codebase into a clickable call/import-graph map
-- **[viewforge](https://github.com/GhostlyGawd/viewforge)** — a pipeline that researches, scripts, and edits YouTube videos
+My work sits at the intersection of developer tooling, agent orchestration, and evidence-driven engineering—turning fragile one-off prompts into repeatable systems with persistent state, regression checks, and operational guardrails.
 
-> kept on the record — 144 hit / 38 miss
+## Featured work
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/GhostlyGawd/recursive-harness">Recursive Harness</a></h3>
+      <p>A self-improving operating layer for AI coding agents, with versioned skills, hooks, regression evals, and a calibration ledger.</p>
+      <p><strong>Python · PowerShell · TypeScript</strong></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/GhostlyGawd/grove">Grove</a></h3>
+      <p>Mission control for parallel CLI coding agents running in isolated Git worktrees, with terminals, diffs, and live monitoring.</p>
+      <p><strong>TypeScript · React · Playwright</strong><br><a href="https://ghostlygawd.github.io/grove/">Live site →</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/GhostlyGawd/codeweb">Codeweb</a></h3>
+      <p>A codebase intelligence tool that maps symbols, calls, imports, hotspots, and overlap into an interactive graph.</p>
+      <p><strong>JavaScript · Go · GitHub Actions</strong></p>
+    </td>
+  </tr>
+</table>
+
+## More tools
+
+- **[Goal Prompts](https://github.com/GhostlyGawd/goal-prompts)** — 30 evidence-driven mission briefs for auditing repositories and producing actionable reports. **[Try it live →](https://goal-prompts.vercel.app)**
+- **[Engineering Board](https://github.com/GhostlyGawd/engineering-board)** — autonomous work routing, validation, and session-end accountability for Claude Code. **[View the board →](https://ghostlygawd.github.io/engineering-board/)**
+- **[ViewForge](https://github.com/GhostlyGawd/viewforge)** — a tested, learning-loop pipeline for research, scripting, motion, editing, distribution, and measurement.
+
+## How I build
+
+- **Persistent state over ephemeral context** — important work survives restarts, handoffs, and context limits.
+- **Measurable learning over vague “self-improvement”** — predictions, outcomes, and regressions stay on the record.
+- **Isolation and recovery by design** — worktrees, bounded loops, deterministic gates, and inspectable artifacts.
+- **Tools that compose** — focused building blocks for real agent-assisted engineering workflows.
+
+`TypeScript` · `React` · `Next.js` · `Python` · `PowerShell` · `Shell` · `GitHub Actions` · `Playwright`
+
+<p align="center">
+  <strong>Building practical infrastructure for serious agentic engineering.</strong>
+</p>

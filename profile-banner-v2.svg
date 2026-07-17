@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">Ghostly — AI agent systems and developer tools</title>
+  <desc id="desc">A dark professional banner with warm amber accents and an agent workflow diagram.</desc>
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e0d0b"/>
+      <stop offset="0.62" stop-color="#15120e"/>
+      <stop offset="1" stop-color="#0e0d0b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0a629"/>
+      <stop offset="1" stop-color="#ffd477"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f6e8cc" stroke-opacity="0.035"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="440" rx="24" fill="url(#background)"/>
+  <rect width="1600" height="440" rx="24" fill="url(#grid)"/>
+  <rect x="0" y="0" width="8" height="440" rx="4" fill="url(#accent)"/>
+
+  <g transform="translate(78 72)">
+    <path d="M0 42C0 18.8 18.8 0 42 0s42 18.8 42 42v58L70 86l-14 14-14-14-14 14-14-14L0 100V42Z"
+          fill="none" stroke="#d6c4a3" stroke-width="3"/>
+    <circle cx="29" cy="42" r="4" fill="#f0a629"/>
+    <circle cx="55" cy="42" r="4" fill="#f0a629"/>
+  </g>
+
+  <g transform="translate(200 64)">
+    <text x="0" y="86" fill="#f6e8cc" font-family="Georgia, 'Times New Roman', serif" font-size="92" letter-spacing="-3">ghostly<tspan fill="#f0a629">.</tspan></text>
+    <text x="2" y="137" fill="#f0a629" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4">AI AGENT SYSTEMS + DEVELOPER TOOLS</text>
+
+    <text x="2" y="210" fill="#d6c4a3" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500">
+      Durable workflows. Observable agents.
+    </text>
+    <text x="2" y="250" fill="#d6c4a3" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="500">
+      Evidence-backed engineering.
+    </text>
+
+    <g transform="translate(2 292)" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">
+      <rect width="170" height="42" rx="21" fill="#1b1711" stroke="#5a4930"/>
+      <text x="85" y="26" text-anchor="middle" fill="#d6c4a3">ORCHESTRATION</text>
+      <rect x="186" width="126" height="42" rx="21" fill="#1b1711" stroke="#5a4930"/>
+      <text x="249" y="26" text-anchor="middle" fill="#d6c4a3">TOOLING</text>
+      <rect x="328" width="144" height="42" rx="21" fill="#1b1711" stroke="#5a4930"/>
+      <text x="400" y="26" text-anchor="middle" fill="#d6c4a3">EVALUATION</text>
+    </g>
+  </g>
+
+  <g transform="translate(1020 52)" font-family="'Segoe UI', Arial, sans-serif">
+    <circle cx="250" cy="170" r="118" fill="#f0a629" opacity="0.055" filter="url(#glow)"/>
+
+    <g fill="none" stroke="#6d5737" stroke-width="2">
+      <path d="M120 92H248"/>
+      <path d="M324 124V214"/>
+      <path d="M248 248H120"/>
+      <path d="M120 248V132" stroke-dasharray="7 9"/>
+    </g>
+    <g fill="#f0a629">
+      <path d="M248 92l-12-7v14Z"/>
+      <path d="M324 214l-7-12h14Z"/>
+      <path d="M120 248l12-7v14Z"/>
+    </g>
+
+    <g>
+      <rect x="34" y="56" width="116" height="76" rx="12" fill="#19150f" stroke="#5a4930"/>
+      <circle cx="58" cy="80" r="5" fill="#f0a629"/>
+      <text x="58" y="108" fill="#f6e8cc" font-size="16" font-weight="700" letter-spacing="2">AGENT</text>
+    </g>
+    <g>
+      <rect x="248" y="56" width="152" height="76" rx="12" fill="#19150f" stroke="#f0a629"/>
+      <circle cx="274" cy="80" r="5" fill="#f0a629"/>
+      <text x="274" y="108" fill="#f6e8cc" font-size="16" font-weight="700" letter-spacing="2">DURABLE STATE</text>
+    </g>
+    <g>
+      <rect x="248" y="214" width="152" height="76" rx="12" fill="#19150f" stroke="#5a4930"/>
+      <circle cx="274" cy="238" r="5" fill="#f0a629"/>
+      <text x="274" y="266" fill="#f6e8cc" font-size="16" font-weight="700" letter-spacing="2">EVALUATION</text>
+    </g>
+    <g>
+      <rect x="34" y="214" width="116" height="76" rx="12" fill="#19150f" stroke="#5a4930"/>
+      <circle cx="58" cy="238" r="5" fill="#f0a629"/>
+      <text x="58" y="266" fill="#f6e8cc" font-size="16" font-weight="700" letter-spacing="2">RECOVERY</text>
+    </g>
+
+    <text x="34" y="350" fill="#887354" font-size="13" font-weight="700" letter-spacing="3">BUILD  ·  MEASURE  ·  LEARN  ·  REPEAT</text>
+  </g>
+</svg>
